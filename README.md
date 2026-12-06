@@ -1,1 +1,1 @@
-VR game for oned who doesnt have it 
+VR Lab game for DIS by meee
